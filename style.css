@@ -1,0 +1,67 @@
+/* Page layout */
+html,body{
+height:100%;
+}
+body{
+margin:0;
+min-height:100vh;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:18px;
+font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+background: linear-gradient(135deg,var(--bg-1), var(--bg-2));
+-webkit-font-smoothing:antialiased;
+color: #2278e1;
+padding:24px;
+}
+
+
+/* Input styling */
+input[type="text"]{
+width:360px;
+max-width:92vw;
+height:52px;
+padding:0 18px;
+border-radius:12px;
+border: none;
+outline: none;
+background: rgba(255,255,255,0.06);
+box-shadow: 0 6px 18px rgba(2,6,23,0.6), inset 0 -2px 6px rgba(255,255,255,0.02);
+font-size:16px;
+letter-spacing:0.4px;
+text-align:center;
+transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+
+input[type="text"]:focus{
+transform: translateY(-2px);
+box-shadow: 0 10px 26px rgba(2,6,23,0.7), 0 0 0 4px rgba(96,165,250,0.07);
+background: rgba(255,255,255,0.08);
+}
+
+
+/* Make it obvious that the field is readonly but selectable */
+input[readonly]{
+cursor:text;
+}
+
+
+/* Button styling */
+button{
+appearance: none;
+-webkit-appearance:none;
+height:52px;
+padding:0 20px;
+border-radius:12px;
+border: none;
+font-weight:600;
+font-size:15px;
+letter-spacing:0.4px;
+cursor:pointer;
+background: linear-gradient(90deg,var(--accent-1), var(--accent-2));
+color: #18063a;
+box-shadow: 0 8px 24px rgba(96,165,250,0.14), 0 2px 6px rgba(2,6,23,0.45);
+}
